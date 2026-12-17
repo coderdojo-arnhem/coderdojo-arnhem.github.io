@@ -5,7 +5,7 @@ layout: post
 tags: [coderdojo]
 thumbnail: /static/img/blog/cd11.png
 ---
-Zaterdag 17 juni was een bijzondere CoderDojo. Een keertje niet binnen achter een computerscherm, maar bij de Bibliotheek in Presikhaaf lekker buiten op de speelplaats. Een unplugged Dojo, met andere woorden: spelletjes doen die te maken hebben met computers/programmeren maar dan zonder computers!.
+Zaterdag 17 juni 2017 was een bijzondere CoderDojo. Een keertje niet binnen achter een computerscherm, maar bij de Bibliotheek in Presikhaaf lekker buiten op de speelplaats. Een unplugged Dojo, met andere woorden: spelletjes doen die te maken hebben met computers/programmeren maar dan zonder computers!.
 
 ![CoderDojo #11: Unplugged](/static/img/blog/IMG_2999.jpg)
 ![CoderDojo #11: Unplugged](/static/img/blog/IMG_3009-1.jpg)

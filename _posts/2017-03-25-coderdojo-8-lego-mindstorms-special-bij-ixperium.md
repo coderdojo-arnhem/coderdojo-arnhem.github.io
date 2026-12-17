@@ -4,7 +4,7 @@ author: Maud
 layout: post
 tags: [coderdojo, mindstorms]
 ---
-Deze CoderDojo waren we te gast in het [iXperium](https://ixperium.nl/ixperium-arnhem/) in Arnhem. Een plek waar leerlingen en leraren van alles kunnen leren over ict-onderwijs. Het iXperium heeft veel materialen voor technisch onderwijs en vandaag konden we de Lego Mindstorms lenen.
+Deze CoderDojo waren we te gast in het [iXperium](https://www.ixperium.nl/kennisnetwerk/onze-aanpak/ixperiumlabs/ixperiumlab-educatie/ixperiumlab-educatie-arnhem/) in Arnhem. Een plek waar leerlingen en leraren van alles kunnen leren over ict-onderwijs. Het iXperium heeft veel materialen voor technisch onderwijs en vandaag konden we de Lego Mindstorms lenen.
 
 Lego Mindstorms is een kleine computer die je kunt programmeren. Met Lego kun je de computer ombouwen tot een robot, door armen, wieltjes en andere sensoren toe te voegen.
 
